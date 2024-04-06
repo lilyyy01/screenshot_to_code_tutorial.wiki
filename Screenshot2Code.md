@@ -1,1 +1,1 @@
-[![Video recording for Screenshot To Code GPT](image/screen2code.png)](movie/vercel_v0.mp4)
+[![Video recording for Screenshot To Code GPT](image/screen2code.png)](https://github.com/lilyyy01/screenshot_to_code_tutorial/blob/main/movie/GPTs_screen2code.mp4)
